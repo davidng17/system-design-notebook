@@ -1,0 +1,12 @@
+# Java
+target/
+*.class
+*.jar
+.idea/
+*.iml
+
+# Go
+bin/
+
+# OS
+.DS_Store
