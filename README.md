@@ -4,14 +4,32 @@ Hands-on system design solutions with problem breakdowns, design decisions, and 
 
 ## Problems
 
-| # | Problem | Key Concepts | Status |
-|---|---------|-------------|--------|
-| 1 | [Rate Limiter](problems/rate-limiter/) | Token bucket, sliding window | 🚧 |
-| 2 | URL Shortener | Hashing, base62, DB design | ⬚ |
-| 3 | Message Queue | Pub/sub, ordering, persistence | ⬚ |
-| 4 | Distributed Cache | Consistent hashing, eviction | ⬚ |
-| 5 | Search Autocomplete | Trie, ranking, prefix matching | ⬚ |
-| 6 | Notification System | Fan-out, delivery guarantees | ⬚ |
+| # | Problem                                              | Key Concepts                      | Status |
+|---|------------------------------------------------------|-----------------------------------|--------|
+| 1 | [Rate Limiter](problems/rate-limiter/)               | Token bucket, sliding window      | 🚧     |
+| 2 | URL Shortener                                        | Hashing, base62, DB design        | ⬚      |
+| 3 | Message Queue                                        | Pub/sub, ordering, persistence    | ⬚      |
+| 4 | Distributed Cache                                    | Consistent hashing, eviction      | ⬚      |
+| 5 | Search Autocomplete                                  | Trie, ranking, prefix matching    | ⬚      |
+| 6 | [Notification System](problems/notification-system/) | Fan-out, ranking, grouping, dedup | 🚧     |
+
+## Concepts
+
+Foundational building blocks referenced across problems → [concepts/](concepts/)
+
+| Category      | Topics                                                                  |
+|---------------|-------------------------------------------------------------------------|
+| Edge          | CDN, WAF, DDoS Protection, DNS                                          |
+| Routing       | Load Balancer, Reverse Proxy, API Gateway                               |
+| Networking    | Service Mesh, Service Discovery, gRPC vs REST                           |
+| Data          | Caching, Replication, Partitioning, CAP Theorem                         |
+| Storage       | SQL vs NoSQL, Object Storage, Time-Series DB, Search Engines            |
+| Messaging     | Message Queues, Event Streaming, Pub/Sub                                |
+| Reliability   | Circuit Breaker, Retry & Backoff, Bulkhead, Health Checks, Failover     |
+| Consistency   | Distributed Transactions, Saga Pattern, Eventual Consistency, Consensus |
+| Security      | AuthN/AuthZ, OAuth/OIDC, mTLS, Rate Limiting                            |
+| Observability | Logging, Metrics, Distributed Tracing                                   |
+| Scaling       | Horizontal vs Vertical, Auto-Scaling, Connection Pooling                |
 
 ## Structure
 

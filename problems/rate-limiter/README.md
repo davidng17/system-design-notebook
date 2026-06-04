@@ -2,16 +2,19 @@
 
 ## Problem Statement
 
-Design a rate limiter that controls the number of requests a client can send within a time window. Used in APIs, web servers, and distributed systems to prevent abuse and ensure fair resource usage.
+Design a rate limiter that controls the number of requests a client can send within a time window. Used in APIs, web
+servers, and distributed systems to prevent abuse and ensure fair resource usage.
 
 ## Constraints & Requirements
 
 ### Functional
+
 - Limit requests per client (by IP or API key)
 - Support multiple algorithms: token bucket, sliding window log, sliding window counter
 - Return appropriate response (allow/deny) with remaining quota info
 
 ### Non-functional
+
 - Throughput: handle 10K+ decisions/sec per instance
 - Latency: < 1ms per decision
 - Availability: fail-open (allow traffic if limiter is down)

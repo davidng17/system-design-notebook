@@ -10,9 +10,10 @@
 - 
 
 ### Non-functional
-- Throughput: 
-- Latency: 
-- Availability: 
+
+- Throughput:
+- Latency:
+- Availability:
 
 ## Definition of Done
 
